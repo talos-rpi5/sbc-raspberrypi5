@@ -19,3 +19,5 @@ dtoverlay=disable-bt
 dtoverlay=disable-wifi
 # Enable PCIe for NVMe
 dtparam=pciex1
+# Enable PCIe gen 3
+dtparam=pciex1_gen=3
